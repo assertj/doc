@@ -2,9 +2,12 @@
 
 [![Github CI status](https://github.com/assertj/doc/workflows/CI/badge.svg)](https://github.com/assertj/doc/actions?query=workflow%3ACI)
 
-The AssertJ User Guide is available here: https://assertj.github.io/doc/
+The AssertJ User Guide has moved to https://docs.assertj.dev/ and its sources to the repositories of the
+AssertJ modules.
 
-This project contains the AsciiDoc sources for the guide.
+https://assertj.github.io/doc/ now only serves `redirect/index.html`, which sends each anchor of the old
+single-page guide to its page on the new site. The targets are pinned to the versions that were
+current at the time of the move.
 
 ## Structure
 
