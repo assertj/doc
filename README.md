@@ -1,10 +1,11 @@
 # AssertJ User Guide
 
-[![Github CI status](https://github.com/assertj/doc/workflows/CI/badge.svg)](https://github.com/assertj/doc/actions?query=workflow%3ACI)
+> [!NOTE]
+> This repository is archived. The AssertJ User Guide has moved to https://docs.assertj.dev/ and its
+> sources to the repositories of the AssertJ modules.
 
-The AssertJ User Guide is available here: https://assertj.github.io/doc/
-
-This project contains the AsciiDoc sources for the guide.
+This project contains the AsciiDoc sources of the old single-page guide that was available at
+https://assertj.github.io/doc/.
 
 ## Structure
 
